@@ -1,6 +1,7 @@
 # BabelDOC WebUI
 
 基于 [NiceGUI](https://nicegui.io/) 构建的 [BabelDOC](https://github.com/funstory-ai/BabelDOC) Web 界面，让 PDF 文档翻译更简单。
+其中[retain-pdf](https://github.com/wxyhgk/retain-pdf.git)也是同类产品，支持OCR。
 
 ## 功能特点
 
